@@ -6,11 +6,15 @@ This is a solution to the [FAQ accordion challenge on Frontend Mentor](https://w
 
 - [Overview](#overview)
   - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
+  - [Screenshot](./screenshot.png.)
+  - [Links](https://github.com/ayorufai93/faq-accordion.git)
 - [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
+  - [Built with](#built-with
+  HTML,CSS and JAVASCRIPT)
+  - [What I learned](## What I learned
+- How to use aria-expanded for accessibility
+- How to animate with max-height transition
+- How JavaScript toggles CSS classes)
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
 - [Author](#author)
