@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs</title>
+    <link rel="stylesheet" href="faq.css">
+    <link rel="icon" type="image/png" href="./assets/images/favicon-32x32.png">
+</head>
+<body>
+    <header>
+      <div class="header-img">
+       <img src="assets/images/background-pattern-desktop.svg" alt="background img">
+      </div>
+        </header>
+
+      <main class="container">
+       <div class="faq-card">
+      
+        <div class="faq-header">
+            <img src="assets/images/icon-star.svg" alt="star icon">
+            <h1>FAQs</h1>
+        </div>
+
+        <div class="faq-list" >
+         
+            <div class="faq-item">
+        <!-- FAQ item 1 -->
+        <button class="faq-question"  aria-expanded="true" aria-controls="answer-1" id="question-1">
+          What is Frontend Mentor, and how will it help me?
+          <span class="faq-icon">
+          <img src="assets/images/icon-minus.svg" alt="minus icon">
+            </span>
+            </button>
+            <!-- FAQ answer 1 -->
+            <div class="faq-answer" id="answer-1" role="region" aria-labelledby="question-1">
+          <p>Frontend Mentor offers realistic coding challenges to help developers improve their frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for all levels and ideal for portfolio building.</p>
+        </div>
+        <!-- FAQ item 2 -->
+         <div class="faq-item">
+         <button  class="faq-question" aria-expanded="false" aria-controls="answer-2" id="question-2">
+          Is Frontend Mentor free?
+            <span class="faq-icon" aria-hidden="true">
+                <img src="assets/images/icon-plus.svg" alt="plus icon">
+                </span>
+         </button>
+            <!-- FAQ answer 2 -->
+            <div class="faq-answer" id="answer-2" role="region" aria-labelledby="question-2">
+          <p>Frontend Mentor offers both free and premium challenges. Free challenges are available to everyone, while premium challenges require a subscription for access to additional features and content.</p>
+         </div>
+        <!-- FAQ item 3 -->
+         <div class="faq-item">
+         <button  class="faq-question" aria-expanded="false" aria-controls="answer-3" id="question-3">
+           Can I use Frontend Mentor projects in my portfolio?
+            <span class="faq-icon" aria-hidden="true">
+                <img src="assets/images/icon-plus.svg" alt="plus icon">
+                </span>
+         </button>
+            <!-- FAQ answer 3 -->
+            <div class="faq-answer" id="answer-3" role="region" aria-labelledby="question-3">
+           <p>Yes! You're encouraged to add completed projects to your portfolio. It's a great way to showcase real-world skills to potential employers.</p>
+         </div>
+       </div>
+       <!-- FAQ item 4 -->
+        <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="answer-4" id="question-4">
+                How can i get help if am stuck on a challenge?
+               <span class="faq-icon" aria-hidden="true">
+                <img src="assets/images/icon-plus.svg" alt="plus icon">
+                </span>
+            </button>
+            <!--FAQ answer4-->
+            <div class="faq-answer" id="answer-4" role="region" aria-labelledby="question-4">
+          <p>Frontend Mentor has an active community on Slack and Discord where you can ask questions, share solutions, and get feedback from other developers.</p>
+        </div>
+        </div>
+       </div>
+      </main>
+      <script>
+    const questions = document.querySelectorAll('.faq-question');
+
+questions.forEach(question => {
+  question.addEventListener('click', () => {
+    
+    const answer = document.getElementById(question.getAttribute('aria-controls'));
+    const isOpen = question.getAttribute('aria-expanded') === 'true';
+
+    // close all others first
+    questions.forEach(q => {
+      q.setAttribute('aria-expanded', 'false');
+      document.getElementById(q.getAttribute('aria-controls')).classList.remove('open');
+    });
+
+    // if it wasn't open, open it
+    if (!isOpen) {
+      question.setAttribute('aria-expanded', 'true');
+      answer.classList.add('open');
+    }
+
+  });
+});
+      </script>
+</body>
+</html>
